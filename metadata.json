@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Tanga Scout - Waskauti wa Tanga",
+  "description": "Tovuti rasmi ya Waskauti wa Mkoa wa Tanga, ikionyesha harakati, mafunzo, na huduma kwa jamii.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
